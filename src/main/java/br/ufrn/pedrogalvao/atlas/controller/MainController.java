@@ -1,0 +1,48 @@
+package br.ufrn.pedrogalvao.atlas.controller;
+
+import javafx.fxml.FXML;
+import javafx.scene.control.ListView;
+import javafx.scene.control.MenuBar;
+import javafx.scene.control.SplitPane;
+import javafx.scene.control.TextField;
+import javafx.scene.layout.BorderPane;
+import javafx.scene.layout.HBox;
+import javafx.scene.layout.StackPane;
+import javafx.scene.layout.VBox;
+
+public class MainController {
+
+    @FXML
+    private BorderPane root;
+
+    @FXML
+    private MenuBar menuBar;
+
+    @FXML
+    private SplitPane mainSplitPane;
+
+    @FXML
+    private VBox missionsPane;
+
+    @FXML
+    private TextField searchField;
+
+    @FXML
+    private ListView<String> missionList;
+
+    @FXML
+    private StackPane missionDashboard;
+
+    @FXML
+    private HBox statusBar;
+
+    @FXML
+    public void initialize() {
+
+        System.out.println("==================================");
+        System.out.println(" ATLAS Ground Station iniciada");
+        System.out.println("==================================");
+
+    }
+
+}
