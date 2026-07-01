@@ -1,0 +1,41 @@
+.dialog-content{
+
+    -fx-background-color: -bg-primary;
+
+}
+
+.dialog-label{
+
+    -fx-text-fill: -text-primary;
+
+    -fx-font-weight: bold;
+
+}
+
+.text-area{
+
+    -fx-background-color: -bg-surface;
+
+    -fx-control-inner-background: -bg-surface;
+
+    -fx-text-fill: -text-primary;
+
+    -fx-prompt-text-fill: -text-disabled;
+
+    -fx-border-color: -border-color;
+
+    -fx-background-radius: 8;
+
+    -fx-border-radius: 8;
+
+}
+
+.dialog-buttons{
+
+    -fx-background-color: -bg-secondary;
+
+    -fx-border-color: -border-color;
+
+    -fx-border-width: 1 0 0 0;
+
+}

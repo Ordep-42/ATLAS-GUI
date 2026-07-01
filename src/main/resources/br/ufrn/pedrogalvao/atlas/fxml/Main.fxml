@@ -53,7 +53,7 @@
       <menus>
         <Menu mnemonicParsing="false" text="Missão">
           <items>
-            <MenuItem mnemonicParsing="false" text="Criar nova" />
+            <MenuItem mnemonicParsing="false" onAction="#onCreateMission" text="Criar nova" />
             <MenuItem mnemonicParsing="false" text="Editar" />
             <SeparatorMenuItem mnemonicParsing="false" />
             <MenuItem mnemonicParsing="false" text="Excluir" />

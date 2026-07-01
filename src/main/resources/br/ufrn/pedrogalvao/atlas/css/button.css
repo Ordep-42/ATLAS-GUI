@@ -1,0 +1,17 @@
+.primary-button{
+
+    -fx-background-color: -action;
+
+    -fx-text-fill: white;
+
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 8;
+
+}
+
+.primary-button:hover{
+
+    -fx-opacity: 0.9;
+
+}

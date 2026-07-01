@@ -1,12 +1,16 @@
 package br.ufrn.pedrogalvao.atlas.controller;
 
+import java.io.IOException;
 import java.time.Instant;
 
+import br.ufrn.pedrogalvao.atlas.AtlasApplication;
 import br.ufrn.pedrogalvao.atlas.model.MissionStatus;
 import br.ufrn.pedrogalvao.atlas.model.MissionSummary;
 import br.ufrn.pedrogalvao.atlas.service.MissionService;
 import br.ufrn.pedrogalvao.atlas.view.MissionCell;
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Scene;
 import javafx.scene.control.ListView;
 import javafx.scene.control.MenuBar;
 import javafx.scene.control.SplitPane;
@@ -15,6 +19,8 @@ import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
+import javafx.stage.Modality;
+import javafx.stage.Stage;
 
 public class MainController {
 
@@ -43,7 +49,7 @@ public class MainController {
     private HBox statusBar;
 
     private final MissionService missionService =
-            new MissionService();
+            MissionService.getInstance();
     
     @FXML
     public void initialize() {
@@ -58,6 +64,47 @@ public class MainController {
 
         missionService.refresh();
         
+    }
+    
+    @FXML
+    private void onCreateMission() {
+
+        try {
+
+            FXMLLoader loader =
+                    new FXMLLoader(
+                            AtlasApplication.class.getResource(
+                                    "/br/ufrn/pedrogalvao/atlas/fxml/CreateMissionDialog.fxml"));
+
+            Scene scene =
+                    new Scene(loader.load());
+
+            scene.getStylesheets().add(
+                    AtlasApplication.class
+                            .getResource(
+                                    "/br/ufrn/pedrogalvao/atlas/css/atlas.css")
+                            .toExternalForm());
+
+            Stage stage = new Stage();
+
+            stage.setTitle("Nova Missão");
+
+            stage.setScene(scene);
+
+            stage.setResizable(false);
+
+            stage.initModality(Modality.APPLICATION_MODAL);
+
+            stage.showAndWait();
+
+            missionService.refresh();
+
+        } catch (IOException e) {
+
+            e.printStackTrace();
+
+        }
+
     }
 
 }
