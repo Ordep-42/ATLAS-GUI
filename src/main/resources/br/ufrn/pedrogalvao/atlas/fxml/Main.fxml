@@ -121,22 +121,22 @@
    <center>
     <SplitPane fx:id="mainSplitPane" dividerPositions="0.28" focusTraversable="true" prefHeight="-1.0" prefWidth="-1.0" BorderPane.alignment="CENTER">
       <items>
-            <VBox fx:id="missionsPane" prefHeight="553.0" prefWidth="235.0" spacing="8.0" styleClass="missions-panel">
+            <VBox fx:id="missionsPane" spacing="8.0" styleClass="missions-panel">
                <children>
             <Label alignment="CENTER" minWidth="60.0" prefWidth="-1.0" styleClass="panel-title" text="Missões" textAlignment="CENTER" wrapText="false">
                      <VBox.margin>
                         <Insets top="5.0" />
                      </VBox.margin>
             </Label>
-                  <TextField fx:id="searchField" promptText="Pesquise pelo nome">
+                  <TextField fx:id="searchField" promptText="Pesquise pelo nome" styleClass="mission-search">
                      <VBox.margin>
                         <Insets bottom="5.0" left="8.0" right="8.0" top="5.0" />
                      </VBox.margin>
                   </TextField>
-                  <ListView fx:id="missionList" prefHeight="0.0" prefWidth="0.0" VBox.vgrow="ALWAYS" />
+                  <ListView fx:id="missionList" styleClass="mission-list" VBox.vgrow="ALWAYS" />
                </children>
             </VBox>
-            <StackPane fx:id="missionDashboard" prefHeight="150.0" prefWidth="200.0" styleClass="dashboard">
+            <StackPane fx:id="missionDashboard" styleClass="dashboard">
                <children>
                   <Label text="Nenhuma missão selecionada" />
                </children>

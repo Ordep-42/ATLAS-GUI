@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="94.0" prefWidth="264.0" styleClass="mission-card" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.ufrn.pedrogalvao.atlas.controller.MissionCellController">
+   <children>
+      <VBox alignment="CENTER_LEFT" prefHeight="94.0" prefWidth="264.0" spacing="4.0" styleClass="mission-card-content">
+         <children>
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="6.0">
+               <children>
+                  <Label fx:id="nameLabel" alignment="CENTER" contentDisplay="CENTER" styleClass="mission-name" text="Nome" textAlignment="JUSTIFY" textFill="#ececec" wrapText="true" HBox.hgrow="ALWAYS">
+                     <font>
+                        <Font name="System Bold" size="16.0" />
+                     </font>
+                  </Label>
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Circle fx:id="statusIndicator" fill="#2ecc71" radius="11.0" stroke="BLACK" strokeType="INSIDE" styleClass="mission-status" />
+               </children>
+            </HBox>
+            <Label fx:id="statusLabel" alignment="CENTER" contentDisplay="CENTER" styleClass="mission-status-text" text="Status" textAlignment="JUSTIFY" textFill="#b0b0b0" />
+            <Label fx:id="telemetryLabel" alignment="CENTER" styleClass="mission-last-tm" text="Última telemetria" textAlignment="JUSTIFY" textFill="#909090" />
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="12.0" right="12.0" />
+         </padding>
+      </VBox>
+   </children>
+</AnchorPane>

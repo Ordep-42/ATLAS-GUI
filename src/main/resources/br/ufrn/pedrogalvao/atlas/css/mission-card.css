@@ -1,0 +1,76 @@
+.mission-card {
+
+    -fx-background-color: -bg-secondary;
+
+    -fx-background-radius: 8;
+
+    -fx-border-radius: 8;
+
+    -fx-border-color: -border-color;
+    -fx-border-width: 1;
+}
+
+.mission-card:hover {
+    -fx-background-color: -bg-hover-card;
+}
+
+.mission-card-selected {
+
+    -fx-background-color: -bg-selected;
+
+    -fx-border-color: -telemetry;
+}
+
+.mission-card-content {
+
+    -fx-padding: 10 12;
+
+    -fx-spacing: 4;
+}
+
+.mission-name {
+
+    -fx-font-size: 15px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: -text-primary;
+}
+
+.mission-status-text {
+
+    -fx-font-size: 12px;
+
+    -fx-text-fill: -text-secondary;
+}
+
+.mission-last-tm {
+
+    -fx-font-size: 11px;
+
+    -fx-text-fill: -text-muted;
+}
+
+.mission-status {
+    -fx-fill: -status-online;
+}
+
+.status-active {
+    -fx-fill: -status-online;
+}
+
+.status-safe {
+    -fx-fill: -status-warning;
+}
+
+.status-aborted {
+    -fx-fill: -status-critical;
+}
+
+.status-planned {
+    -fx-fill: -orbit;
+}
+
+.status-completed {
+    -fx-fill: -status-completed;
+}

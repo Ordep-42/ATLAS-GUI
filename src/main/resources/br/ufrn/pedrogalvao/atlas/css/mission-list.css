@@ -1,0 +1,54 @@
+.missions-panel {
+
+    -fx-background-color: -bg-secondary;
+
+    -fx-padding: 12;
+    -fx-spacing: 8;
+}
+
+.panel-title {
+
+    -fx-text-fill: -text-primary;
+
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.mission-search {
+
+    -fx-background-color: -bg-surface;
+
+    -fx-text-fill: -text-primary;
+    -fx-prompt-text-fill: -text-disabled;
+
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+
+    -fx-border-color: -border-color;
+}
+
+.mission-list {
+
+    -fx-background-color: transparent;
+
+    -fx-control-inner-background: -bg-secondary;
+
+    -fx-border-color: transparent;
+}
+
+.list-cell {
+
+    -fx-background-color: transparent;
+
+    -fx-text-fill: -text-primary;
+
+    -fx-padding: 10;
+}
+
+.list-cell:hover {
+    -fx-background-color: -bg-hover;
+}
+
+.list-cell:selected {
+    -fx-background-color: -bg-selected;
+}

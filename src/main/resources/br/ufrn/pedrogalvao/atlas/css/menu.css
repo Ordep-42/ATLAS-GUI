@@ -1,0 +1,50 @@
+.atlas-menu {
+    -fx-padding: 2 6;
+}
+
+.menu-bar {
+
+    -fx-background-color: -bg-secondary;
+
+    -fx-border-color: -border-color;
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu .label {
+    -fx-text-fill: -text-primary;
+}
+
+.menu:hover {
+    -fx-background-color: -bg-surface;
+}
+
+.menu:showing {
+    -fx-background-color: -border-color;
+}
+
+.context-menu {
+
+    -fx-background-color: -bg-secondary;
+
+    -fx-border-color: -border-color;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item .label {
+    -fx-text-fill: -text-primary;
+}
+
+.menu-item:focused {
+    -fx-background-color: -border-color;
+}
+
+.menu-item:focused .label {
+    -fx-text-fill: -text-primary;
+}
+
+.separator .line {
+    -fx-border-color: -border-color;
+}

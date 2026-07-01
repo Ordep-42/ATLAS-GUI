@@ -1,0 +1,26 @@
+.root {
+
+    -bg-primary:      #0B0E14;
+    -bg-secondary:    #1A2333;
+    -bg-surface:      #202B3D;
+    -bg-hover:        #2B3950;
+    -bg-selected:     #31425D;
+    -bg-hover-card:   #243247;
+
+    -text-primary:    #FFFFFF;
+    -text-secondary:  #A6B4C9;
+    -text-disabled:   #6E7C91;
+    -text-muted:      #7D8FA8;
+
+    -border-color:    #304057;
+
+    -telemetry:       #00E5FF;
+    -orbit:           #7C93C3;
+
+    -status-online:   #00C853;
+    -status-warning:  #FF9100;
+    -status-critical: #FF3D00;
+    -status-action:   #FF4F00;
+    -status-completed:#B0BEC5;
+
+}
